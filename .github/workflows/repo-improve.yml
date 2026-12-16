@@ -33,6 +33,7 @@ jobs:
       issue_number: ${{ github.event.issue.number }}
       focus: ${{ github.event_name == 'workflow_dispatch' && inputs.focus || '' }}
       comment_body: ${{ github.event.comment.body }}
-      model: gemini-2.5-flash
     secrets:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      MANIFEST_AGENT_URL: ${{ secrets.MANIFEST_AGENT_URL }}
+      MANIFEST_AGENT_KEY: ${{ secrets.MANIFEST_AGENT_KEY }}
